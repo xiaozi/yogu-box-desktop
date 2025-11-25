@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/typography';
+
+/* 配置深色模式使用类名策略 */
+@variant dark (&:where(.dark, .dark *));
+
+/* 设置颜色方案 */
+.dark {
+  color-scheme: dark;
+}
+
+.light {
+  color-scheme: light;
+}
